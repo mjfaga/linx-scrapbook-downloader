@@ -1,0 +1,12 @@
+# Python build artifacts
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Anything a user might accidentally leave here
+cookie.txt
+*.jpg
+*.mp4
+LINX Scrapbook/
